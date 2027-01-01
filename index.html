@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Syahrul Ramadhan</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="Portofolio & profil Syahrul Ramadhan S: Web Builder, Systems & CRM, AI-driven (Jakarta, Indonesia)." />
+  <link rel="canonical" href="https://syahrul.my.id/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://syahrul.my.id/" />
+  <meta property="og:title" content="Syahrul Ramadhan — Web, CRM & AI Builder" />
+  <meta property="og:description" content="Saya merancang produk web, sistem CRM, dan solusi AI untuk operasional bisnis." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/profile-syahrul.webp" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <style>
+    :root {
+      --background: #FFFFFF;
+      --content: #FAFAFA;
+      --card: #FFFFFF;
+      --card-border: #F0F0F0;
+      --border: #E5E5E5;
+      --foreground: #171717;
+      --muted-foreground: #525252;
+      --placeholder: #A3A3A3;
+      --primary: #B22222;
+      --primary-foreground: #FFFFFF;
+      --secondary: #F5F5F5;
+      --secondary-foreground: #171717;
+      --accent: #B22222;
+      --accent-soft: rgba(178, 34, 34, 0.08);
+      --link: #B22222;
+      --success: #B22222;
+      --error: #991B1B;
+    }
+    html.dark {
+      --background: #0E0E10;
+      --content: #141417;
+      --card: #16161A;
+      --card-border: #242429;
+      --border: #27272D;
+      --foreground: #FAFAFA;
+      --muted-foreground: #A1A1AA;
+      --placeholder: #71717A;
+      --primary: #CD5C5C;
+      --primary-foreground: #FFFFFF;
+      --secondary: #222227;
+      --secondary-foreground: #F4F4F5;
+      --accent: #CD5C5C;
+      --accent-soft: rgba(205, 92, 92, 0.14);
+      --link: #E07A7A;
+      --success: #CD5C5C;
+      --error: #F87171;
+    }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+    .page-section { scroll-margin-top: 84px; }
+    .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    @media print { .no-print { display: none !important; } }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-w-0 min-h-screen flex flex-col">
+
+  <!-- Sticky Glass Header -->
+  <header class="sticky top-0 z-40 border-b border-[var(--border)] bg-[var(--background)]/85 backdrop-blur-md no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Top-Left Name Lockup -->
+      <button type="button" onclick="navigateTo('about')" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-[var(--foreground)] hover:opacity-85 transition-opacity cursor-pointer shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-[var(--accent)] text-white flex items-center justify-center text-xs font-extrabold tracking-tight">SR</span>
+        <span class="text-[15px] font-semibold">Syahrul Ramadhan</span>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-1 p-1 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm">
+        <button type="button" data-nav="about" onclick="navigateTo('about')" class="nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer">About</button>
+        <button type="button" data-nav="work" onclick="navigateTo('work')" class="nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer">Work</button>
+        <button type="button" data-nav="experience" onclick="navigateTo('experience')" class="nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer">Experience</button>
+        <button type="button" data-nav="contact" onclick="navigateTo('contact')" class="nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer">Kontak</button>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="theme-toggle-btn" type="button" onclick="toggleTheme()" aria-label="Ganti tema terang/gelap" title="Ganti tema" class="w-9 h-9 rounded-xl border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors flex items-center justify-center cursor-pointer">
+          <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button id="header-download-cv" type="button" onclick="openCvModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer">
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download CV</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Buka menu navigasi" aria-expanded="false" class="md:hidden w-9 h-9 rounded-xl border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] flex items-center justify-center cursor-pointer">
+          <svg id="menu-icon-open" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+          <svg id="menu-icon-close" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[var(--border)] bg-[var(--background)] px-4 py-3 space-y-1">
+      <button type="button" data-mobile-nav="about" onclick="navigateTo('about'); closeMobileMenu()" class="mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer">About</button>
+      <button type="button" data-mobile-nav="work" onclick="navigateTo('work'); closeMobileMenu()" class="mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer">Work</button>
+      <button type="button" data-mobile-nav="experience" onclick="navigateTo('experience'); closeMobileMenu()" class="mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer">Experience</button>
+      <button type="button" data-mobile-nav="contact" onclick="navigateTo('contact'); closeMobileMenu()" class="mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer">Kontak</button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <div id="home-view">
+
+    <!-- ==================== PAGE: ABOUT (Default) ==================== -->
+    <section id="about" class="page-section pb-16 sm:pb-20" aria-labelledby="about-heading">
+      <!-- Creative Split Hero -->
+      <div class="pb-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6 order-2 lg:order-1">
+          <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">
+            Jakarta, Indonesia &bull; Tersedia untuk Kolaborasi
+          </div>
+
+          <!-- 3-Line Stacked Tagline H1 (No name repetition) -->
+          <h1 id="about-heading" class="text-4xl sm:text-5xl lg:text-[58px] font-extrabold tracking-[-0.035em] leading-[1.06]">
+            <span class="block text-[var(--foreground)]">Web builder.</span>
+            <span class="block text-[var(--foreground)]">Systems &amp; CRM.</span>
+            <span class="block text-[var(--accent)]">AI-driven.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg leading-relaxed text-[var(--muted-foreground)] max-w-xl">
+            Saya merancang produk web, sistem CRM omnichannel, dan integrasi AI yang langsung membantu operasional dan konversi bisnis.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="button" onclick="navigateTo('work')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer">
+              <span>Lihat Karya</span>
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+            </button>
+            <button type="button" onclick="navigateTo('contact')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors cursor-pointer">
+              <span>Hubungi Saya</span>
+            </button>
+            <a href="https://github.com/syahrulramadhans" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Layered Creative Portrait Card -->
+        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-start lg:justify-end">
+          <div class="relative w-60 sm:w-68 lg:w-76">
+            <div class="absolute inset-0 translate-x-2.5 translate-y-2.5 rounded-2xl bg-[var(--accent-soft)] border border-[var(--accent)]/25"></div>
+            <figure class="relative rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--card)] shadow-md">
+              <img src="https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/profile-syahrul.webp" alt="Syahrul Ramadhan" class="w-full aspect-square object-cover object-top block" />
+              <figcaption class="px-4 py-3 border-t border-[var(--border)] bg-[var(--card)] flex items-center justify-between gap-2 text-xs">
+                <span class="font-semibold text-[var(--foreground)]">S.Kom &bull; Product &amp; CRM</span>
+                <span class="font-mono text-[var(--accent)]">syahrul.my.id</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tactile Stat Tiles -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 pb-12">
+        <div class="p-4 sm:p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-1">
+          <div class="w-6 h-1 rounded-full bg-[var(--accent)] mb-2"></div>
+          <div class="text-2xl font-bold tracking-tight tabular-nums text-[var(--foreground)]">1.706+</div>
+          <div class="text-xs text-[var(--muted-foreground)]">MQL+ dalam 12 bulan (peak 120%)</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-1">
+          <div class="w-6 h-1 rounded-full bg-[var(--accent)] mb-2"></div>
+          <div class="text-2xl font-bold tracking-tight tabular-nums text-[var(--foreground)]">300–500</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Inquiry harian lintas 5 cabang</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-1">
+          <div class="w-6 h-1 rounded-full bg-[var(--accent)] mb-2"></div>
+          <div class="text-2xl font-bold tracking-tight tabular-nums text-[var(--foreground)]">3 Produk</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Clinic CRM AI, MXPoint, DompetKita</div>
+        </div>
+        <div class="p-4 sm:p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-1">
+          <div class="w-6 h-1 rounded-full bg-[var(--accent)] mb-2"></div>
+          <div class="text-2xl font-bold tracking-tight tabular-nums text-[var(--foreground)]">AI CS</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Transisi &amp; Knowledge Base AI</div>
+        </div>
+      </div>
+
+      <!-- Bio & Skills with 16 Tech Logos -->
+      <div class="space-y-8 pt-2">
+        <div class="p-6 sm:p-7 rounded-2xl border border-[var(--border)] bg-[var(--card)] grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-4 space-y-1.5">
+            <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Profil Singkat</span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)]">Menjembatani teknologi &amp; operasional bisnis.</h2>
+          </div>
+          <div class="lg:col-span-8 space-y-3 text-sm sm:text-base leading-relaxed text-[var(--muted-foreground)]">
+            <p class="text-[var(--foreground)]">
+              Lulusan <strong>S1 Teknik Informatika (Telkom University)</strong> yang menggabungkan keahlian pengembangan web &amp; AI dengan pengalaman nyata mengelola operasional <strong>Customer Acquisition &amp; CRM Omnichannel</strong> lintas 5 cabang di KYZN.
+            </p>
+            <p>
+              Saya terbiasa merancang alur kerja yang cepat dipakai tim lapangan—mulai dari optimasi SleekFlow, dashboard KPI Looker Studio, transisi <strong>AI Customer Service</strong>, hingga membangun aplikasi web sendiri di Cloudflare Workers &amp; D1, Netlify, dan Firebase.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-lg font-bold tracking-tight text-[var(--foreground)]">Keahlian &amp; Teknologi</h2>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">16 Tools &amp; Stack</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3.5">
+              <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Frontend &amp; UI</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#3178C6"/><path d="M13.3 13.1h-2.4v7.4H8.8v-7.4H6.4v-1.8h6.9v1.8zm6.4 5.2c0 1.4-1.1 2.3-3 2.3-1.2 0-2.2-.3-2.9-.9l.7-1.6c.6.4 1.4.7 2.2.7.7 0 1.1-.2 1.1-.6 0-.4-.3-.6-1.2-.9-1.5-.4-2.5-1.1-2.5-2.5 0-1.4 1.1-2.4 2.9-2.4 1 0 1.9.2 2.5.7l-.6 1.6c-.6-.3-1.2-.5-1.8-.5-.7 0-1 .2-1 .6 0 .4.3.6 1.3.9 1.6.5 2.3 1.2 2.3 2.4z" fill="#fff"/></svg><span>TypeScript</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="#06B6D4"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#06B6D4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" stroke="#06B6D4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" stroke="#06B6D4" stroke-width="1.5"/></svg><span>React / Next.js</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l1.5 16.5L12 21.5l6.5-2L20 3H4z" fill="#E34F26"/><path d="M12 4.5v15.4l5.2-1.6L18.4 4.5H12z" fill="#EF652A"/><path d="M7.5 8h9l-.2 2H9.7l.2 2.2h6.2l-.5 5.3L12 18.6l-3.6-1.1-.2-2.6h2l.1 1.3 1.7.5 1.7-.5.2-2.1H8l-.5-6.1z" fill="#fff"/></svg><span>HTML &amp; CSS</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C13.39 10.84 14.53 12 17 12c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C15.61 7.16 14.47 6 12 6zM7 12c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C8.39 16.84 9.53 18 12 18c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C10.61 13.16 9.47 12 7 12z" fill="#06B6D4"/></svg><span>Tailwind CSS</span></span>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3.5">
+              <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Backend, Cloud &amp; AI</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 16.5H6.2a3.2 3.2 0 01-.4-6.38A4.8 4.8 0 0115.2 8.9a3.5 3.5 0 012.3 7.6z" fill="#F38020"/><path d="M18.2 16.5h2.1a2.2 2.2 0 00.2-4.38 3 3 0 00-2.8-1.62" fill="#FAAD3F"/></svg><span>Cloudflare Workers / D1</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 12l10 10 10-10L12 2z" fill="#00C7B7" fill-opacity="0.18" stroke="#00C7B7" stroke-width="1.6"/><path d="M8.5 12h7M12 8.5v7" stroke="#00C7B7" stroke-width="1.8" stroke-linecap="round"/></svg><span>Netlify</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 17.8L8.2 4.3c.1-.5.8-.6 1.1-.2l2.6 4.9-6.4 8.8z" fill="#FFA000"/><path d="M18.5 17.8L16.3 7.4c-.1-.5-.7-.7-1.1-.3L5.5 17.8l6.1 3.4c.3.2.7.2 1 0l5.9-3.4z" fill="#FFCA28"/><path d="M11.9 9L9.3 4.1c-.3-.4-1-.3-1.1.2L5.5 17.8 11.9 9z" fill="#F57C00"/></svg><span>Firebase</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L20 7.1v9.8L12 21.5 4 16.9V7.1L12 2.5z" fill="#5FA04E" fill-opacity="0.2" stroke="#5FA04E" stroke-width="1.7"/><path d="M9.5 14.5V9.5l5 5v-5" stroke="#5FA04E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Node.js</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.9 3C8.5 3 8.8 4.5 8.8 4.5v2.2h3.3v.7H7.4S5 7.1 5 10.6s2.1 3.4 2.1 3.4h1.3v-1.7s-.1-2.1 2.1-2.1h3.5s2 0 2-1.9V4.9S16.3 3 11.9 3zm-1.6 1.2a.7.7 0 110 1.4.7.7 0 010-1.4z" fill="#3776AB"/><path d="M12.1 21c3.4 0 3.1-1.5 3.1-1.5v-2.2h-3.3v-.7h4.7s2.4.3 2.4-3.2-2.1-3.4-2.1-3.4h-1.3v1.7s.1 2.1-2.1 2.1H10s-2 0-2 1.9v3.4S7.7 21 12.1 21zm1.6-1.2a.7.7 0 110-1.4.7.7 0 010 1.4z" fill="#FFD43B"/></svg><span>Python</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z" fill="#B22222"/><path d="M18.5 16l.7 2.1 2.1.7-2.1.7-.7 2.1-.7-2.1-2.1-.7 2.1-.7.7-2.1z" fill="#B22222"/></svg><span>LLM &amp; AI</span></span>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3.5">
+              <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">CRM, Data &amp; Ops</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#2563EB"/><path d="M7 9.5c0-1.4 1.3-2.5 3-2.5h4c1.7 0 3 1.1 3 2.5S15.7 12 14 12h-4c-1.7 0-3 1.1-3 2.5S8.3 17 10 17h4c1.7 0 3-1.1 3-2.5" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span>SleekFlow</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" stroke="#0EA5E9" stroke-width="1.8"/><path d="M7 15v-4M12 15V8M17 15v-6" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"/></svg><span>Dashbird CRM</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="14" r="4.5" stroke="#4285F4" stroke-width="2"/><circle cx="16.5" cy="8.5" r="2.5" fill="#34A853"/><circle cx="10.5" cy="6.5" r="1.8" fill="#FBBC05"/><circle cx="17.5" cy="16" r="1.8" fill="#EA4335"/></svg><span>Looker Studio</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 0116 0v4a2 2 0 01-2 2h-1.5v-5H19M4 12v4a2 2 0 002 2h1.5v-5H5" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Omnichannel CS</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 016.5 4H20v15H6.5A2.5 2.5 0 004 21V6.5z" stroke="#F59E0B" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9h6M9 12.5h4" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/></svg><span>AI Knowledge Base</span></span>
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 0113.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 01-13.7 5.6L4 15.5M4 20v-4.5h4.5" stroke="#14B8A6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Process Improvement</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE: WORK ==================== -->
+    <section id="work" class="page-section py-16 sm:py-20 border-t border-[var(--border)]" aria-labelledby="work-heading">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[var(--border)] mb-8">
+        <div class="space-y-2">
+          <p class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Work &amp; Showcase</p>
+          <h1 id="work-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--foreground)]">Karya &amp; Produk Live</h1>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-2xl">
+            Aplikasi yang saya bangun lengkap dengan screenshot asli tiap tampilan. Geser slide pada kartu atau klik untuk membuka galeri resolusi penuh.
+          </p>
+        </div>
+        <div class="text-xs font-mono text-[var(--accent)] px-3.5 py-1.5 rounded-xl border border-[var(--accent)]/30 bg-[var(--accent-soft)] self-start sm:self-auto shrink-0">
+          <span id="work-count">3</span> Proyek Aktif
+        </div>
+      </div>
+      <div id="work-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- ==================== PAGE: EXPERIENCE ==================== -->
+    <section id="experience" class="page-section py-16 sm:py-20 border-t border-[var(--border)]" aria-labelledby="experience-heading">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[var(--border)] mb-10">
+        <div class="space-y-2">
+          <p class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Experience</p>
+          <h1 id="experience-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--foreground)]">Pengalaman &amp; Pendidikan</h1>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-2xl">Rekam jejak karier di Customer Acquisition, CRM &amp; AI Systems, serta latar belakang pendidikan.</p>
+        </div>
+        <button type="button" onclick="openCvModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors shrink-0 self-start sm:self-auto cursor-pointer">
+          <span>Unduh Versi CV</span>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" y1="15" x2="12" y2="3" /></svg>
+        </button>
+      </div>
+
+      <!-- Vertical Connected Node Timeline -->
+      <div class="relative pl-6 sm:pl-8 border-l-2 border-[var(--border)] space-y-6">
+        <article class="relative p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-3.5 h-3.5 rounded-full bg-[var(--accent)] ring-4 ring-[var(--background)]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">Customer Acquisition (CA) &mdash; KYZN</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">5 Cabang &bull; Jakarta</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-[var(--accent-soft)] text-[var(--accent)]">Des 2024 &ndash; Sekarang</span>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--foreground)]">Menjadi jembatan strategis <em>middle-funnel</em> antara Marketing &amp; Sales untuk mengonversi digital lead (MQL) menjadi kunjungan cabang &amp; trial class (MQL+), menangani 300–500 inquiry harian via SleekFlow &amp; Dashbird CRM.</p>
+          <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
+            <li>Menghasilkan <strong class="text-[var(--foreground)]">1.706 MQL+</strong> dalam 12 bulan dengan puncak pencapaian <strong class="text-[var(--foreground)]">120%</strong> (Okt 2026).</li>
+            <li>Menginisiasi <em>branch-specific labeling</em>, <em>customer journey tracking</em>, template chat SleekFlow, &amp; KPI Looker Studio.</li>
+            <li>Mendukung proyek <strong class="text-[var(--foreground)]">AI Customer Service Transition (2026)</strong> bersama vendor AI eksternal.</li>
+          </ul>
+        </article>
+
+        <article class="relative p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-2.5">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-3.5 h-3.5 rounded-full bg-[var(--accent)] ring-4 ring-[var(--background)]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-[var(--foreground)]">Independent Product Builder</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Web, CRM &amp; AI Applications &bull; Remote</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono border border-[var(--border)] text-[var(--muted-foreground)]">2025 &ndash; Sekarang</span>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--muted-foreground)]">Merancang dan membangun <strong class="text-[var(--foreground)]">Clinic CRM AI</strong>, <strong class="text-[var(--foreground)]">Match XPoint (MXP League)</strong>, dan <strong class="text-[var(--foreground)]">DompetKita</strong> di atas TypeScript, Cloudflare Workers &amp; D1, Netlify, Firebase, dan integrasi AI.</p>
+        </article>
+
+        <article class="relative p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-2">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-3.5 h-3.5 rounded-full bg-[var(--border)] ring-4 ring-[var(--background)]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base font-bold text-[var(--foreground)]">Data Management (Internship) &mdash; PT Telkom Indonesia, Tbk</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Regional Division VII</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono border border-[var(--border)] text-[var(--muted-foreground)]">Jul &ndash; Agu 2021</span>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--muted-foreground)]">Mengelola, memvalidasi, dan menjaga akurasi data produk serta operasional divisi Regional VII.</p>
+        </article>
+
+        <article class="relative p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-2">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-3.5 h-3.5 rounded-full bg-[var(--border)] ring-4 ring-[var(--background)]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base font-bold text-[var(--foreground)]">Technician Fiber Optic (Internship) &mdash; PT Telkom Akses</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Praktik Kerja Industri</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-mono border border-[var(--border)] text-[var(--muted-foreground)]">Jul &ndash; Okt 2017</span>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--muted-foreground)]">Melakukan splicing kabel fiber optik (<em>fusion splicer</em>), instalasi jaringan pelanggan baru, dan pengujian koneksi lapangan sesuai SOP.</p>
+        </article>
+      </div>
+
+      <!-- Education & Certification Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+        <div class="p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Pendidikan</span>
+          <div class="space-y-3">
+            <div>
+              <div class="font-bold text-sm sm:text-base text-[var(--foreground)]">S1 Teknik Informatika (S.Kom)</div>
+              <div class="text-xs text-[var(--muted-foreground)]">Telkom University Bandung &bull; 2018 &ndash; 2024</div>
+            </div>
+            <div class="pt-2.5 border-t border-[var(--card-border)]">
+              <div class="font-semibold text-sm text-[var(--foreground)]">Teknik Komputer &amp; Jaringan (TKJ)</div>
+              <div class="text-xs text-[var(--muted-foreground)]">SMK Telkom Makassar &bull; 2015 &ndash; 2018</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Sertifikasi &amp; Fokus</span>
+          <div class="space-y-3">
+            <div>
+              <div class="font-bold text-sm sm:text-base text-[var(--foreground)]">Cisco Networking Essentials</div>
+              <div class="text-xs text-[var(--muted-foreground)]">SMK Telkom Makassar &bull; 2017</div>
+            </div>
+            <div class="pt-2.5 border-t border-[var(--card-border)]">
+              <div class="font-semibold text-sm text-[var(--foreground)]">Kompetensi Inti</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Technology, Product &amp; Systems &bull; Process Improvement &bull; Sales &amp; Marketing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE: KONTAK ==================== -->
+    <section id="contact" class="page-section py-16 sm:py-20 border-t border-[var(--border)]" aria-labelledby="contact-heading">
+      <div class="pb-8 border-b border-[var(--border)] mb-8 space-y-2">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Kontak</p>
+        <h1 id="contact-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--foreground)]">Mari Terhubung</h1>
+        <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-2xl">Punya proyek web/AI, kebutuhan optimasi CRM, atau peluang kerja sama? Hubungi langsung lewat WhatsApp, Email, atau formulir pesan di bawah.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-3">
+          <a href="https://wa.me/6281244947803" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 p-4 rounded-2xl border border-[var(--accent)]/40 bg-[var(--accent-soft)] hover:opacity-90 transition-opacity">
+            <div class="min-w-0">
+              <div class="text-xs font-mono text-[var(--accent)]">WhatsApp (Tercepat)</div>
+              <div class="text-sm font-semibold text-[var(--foreground)] truncate">+62 812-4494-7803</div>
+            </div>
+            <span class="text-xs font-semibold text-[var(--accent)] shrink-0">Chat WA &nearr;</span>
+          </a>
+
+          <div class="flex items-center justify-between gap-3 p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)]">
+            <div class="min-w-0">
+              <div class="text-xs text-[var(--muted-foreground)]">Email</div>
+              <div id="contact-email-text" class="text-sm font-medium text-[var(--foreground)] truncate">syahrulramadhans081299@gmail.com</div>
+            </div>
+            <button type="button" onclick="copyEmail()" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors shrink-0 cursor-pointer">Salin</button>
+          </div>
+
+          <a href="https://github.com/syahrulramadhans" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)] hover:border-[var(--accent)] transition-colors">
+            <div class="min-w-0">
+              <div class="text-xs text-[var(--muted-foreground)]">GitHub</div>
+              <div class="text-sm font-medium text-[var(--foreground)] truncate">github.com/syahrulramadhans</div>
+            </div>
+            <span class="text-xs text-[var(--accent)] shrink-0">Buka &nearr;</span>
+          </a>
+
+          <div class="p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)]">
+            <div class="text-xs text-[var(--muted-foreground)]">Domisili</div>
+            <div class="text-sm font-medium text-[var(--foreground)] mt-0.5">Jakarta, Indonesia (Tersedia Remote)</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="space-y-1.5">
+                <label for="input-name" class="block text-xs font-medium text-[var(--muted-foreground)]">Nama</label>
+                <input id="input-name" name="name" type="text" required placeholder="Nama lengkap Anda" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" />
+              </div>
+              <div class="space-y-1.5">
+                <label for="input-email" class="block text-xs font-medium text-[var(--muted-foreground)]">Email</label>
+                <input id="input-email" name="email" type="email" required placeholder="nama@email.com" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" />
+              </div>
+            </div>
+            <div class="space-y-1.5">
+              <label for="input-subject" class="block text-xs font-medium text-[var(--muted-foreground)]">Subjek</label>
+              <input id="input-subject" name="subject" type="text" required placeholder="Misalnya: Kolaborasi Proyek Web / Tawaran Kerja" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" />
+            </div>
+            <div class="space-y-1.5">
+              <label for="input-message" class="block text-xs font-medium text-[var(--muted-foreground)]">Pesan</label>
+              <textarea id="input-message" name="message" rows="4" required placeholder="Ceritakan singkat mengenai kebutuhan atau pesan Anda..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)] resize-y"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+              <span class="text-xs text-[var(--muted-foreground)]">Biasanya dibalas dalam 1&times;24 jam.</span>
+              <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer">Kirim Pesan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- ==================== DEDICATED PROJECT CASE STUDY PAGE ==================== -->
+    <article id="project-view" class="hidden space-y-10" aria-labelledby="proj-title">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="backToWork()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <span>Kembali ke Work</span>
+        </button>
+        <span id="proj-category" class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]"></span>
+      </div>
+
+      <header class="space-y-5 pb-8 border-b border-[var(--border)]">
+        <div class="space-y-3">
+          <h1 id="proj-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[var(--foreground)]"></h1>
+          <p id="proj-summary" class="text-base sm:text-lg leading-relaxed text-[var(--muted-foreground)] max-w-3xl"></p>
+        </div>
+        <div id="proj-actions" class="flex flex-wrap items-center gap-3"></div>
+      </header>
+
+      <section class="space-y-3" aria-label="Galeri screenshot proyek">
+        <div id="proj-gallery-stage" class="rounded-2xl overflow-hidden border border-[var(--border)] bg-[var(--card)] shadow-sm"></div>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div id="proj-gallery-thumbs" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+          <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--accent)] transition-colors cursor-pointer shrink-0">
+            <span>+ Tambah Screenshot</span>
+            <input id="proj-upload-input" type="file" accept="image/*" multiple class="hidden" onchange="handleProjectPageUpload(event)" />
+          </label>
+        </div>
+      </section>
+
+      <section id="proj-meta-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5"></section>
+
+      <section class="space-y-8">
+        <div class="p-6 sm:p-7 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">01 / Latar Belakang &amp; Masalah</span>
+          <h2 class="text-xl font-bold text-[var(--foreground)]">Kenapa aplikasi ini dibuat?</h2>
+          <p id="proj-problem" class="text-sm sm:text-base leading-relaxed text-[var(--muted-foreground)]"></p>
+        </div>
+
+        <div class="space-y-4">
+          <div class="space-y-1">
+            <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">02 / Fitur Utama</span>
+            <h2 class="text-xl font-bold text-[var(--foreground)]">Solusi &amp; Kemampuan Produk</h2>
+          </div>
+          <div id="proj-features" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+
+        <div class="p-6 sm:p-7 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-4">
+          <div class="space-y-1">
+            <span class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">03 / Teknologi &amp; Arsitektur</span>
+            <h2 class="text-xl font-bold text-[var(--foreground)]">Stack yang Digunakan</h2>
+          </div>
+          <p id="proj-architecture" class="text-sm sm:text-base leading-relaxed text-[var(--muted-foreground)]"></p>
+          <div id="proj-tags" class="flex flex-wrap gap-2 pt-1"></div>
+        </div>
+      </section>
+
+      <section id="proj-next" class="pt-6 border-t border-[var(--border)]"></section>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--border)] no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--muted-foreground)]">
+      <div><span class="text-[var(--foreground)] font-medium">&copy; 2026 Syahrul Ramadhan S</span> &bull; syahrul.my.id</div>
+      <div class="flex items-center gap-5">
+        <button type="button" onclick="navigateTo('about')" class="hover:text-[var(--foreground)] transition-colors cursor-pointer">About</button>
+        <button type="button" onclick="navigateTo('work')" class="hover:text-[var(--foreground)] transition-colors cursor-pointer">Work</button>
+        <button type="button" onclick="navigateTo('experience')" class="hover:text-[var(--foreground)] transition-colors cursor-pointer">Experience</button>
+        <button type="button" onclick="navigateTo('contact')" class="hover:text-[var(--foreground)] transition-colors cursor-pointer">Kontak</button>
+        <button type="button" onclick="openCvModal()" class="text-[var(--accent)] font-medium hover:underline cursor-pointer">Download CV</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Work Gallery Detail Modal -->
+  <div id="work-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[var(--border)] bg-[var(--background)] shadow-2xl">
+      <div class="sticky top-0 z-10 flex items-center justify-between gap-4 px-6 py-4 border-b border-[var(--border)] bg-[var(--background)]">
+        <span id="modal-category" class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]"></span>
+        <button type="button" onclick="closeWorkModal()" aria-label="Tutup detail" class="p-1.5 rounded-lg text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-5">
+        <div class="space-y-2.5">
+          <div id="modal-preview" class="relative rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--content)]"></div>
+          <div id="modal-thumbs" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+        </div>
+        <div>
+          <h3 id="modal-title" class="text-xl sm:text-2xl font-bold text-[var(--foreground)]"></h3>
+          <p id="modal-meta" class="text-xs text-[var(--muted-foreground)] mt-1"></p>
+        </div>
+        <div id="modal-tags" class="flex flex-wrap gap-1.5"></div>
+        <div id="modal-body" class="space-y-3 text-sm leading-relaxed text-[var(--foreground)]"></div>
+        <div id="modal-footer" class="pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CV Modal -->
+  <div id="cv-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-2xl border border-[var(--border)] bg-[var(--background)] shadow-2xl">
+      <div class="sticky top-0 flex items-center justify-between gap-4 px-6 py-4 border-b border-[var(--border)] bg-[var(--background)]">
+        <h3 id="cv-modal-title" class="text-sm font-semibold text-[var(--foreground)]">Curriculum Vitae &mdash; Syahrul Ramadhan S</h3>
+        <button type="button" onclick="closeCvModal()" aria-label="Tutup pratinjau CV" class="p-1.5 rounded-lg text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--secondary)] cursor-pointer">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-5 text-sm">
+        <div class="pb-4 border-b border-[var(--border)] flex items-center gap-4">
+          <img src="https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/profile-syahrul.webp" alt="Syahrul Ramadhan" class="w-14 h-14 rounded-xl object-cover object-top border border-[var(--border)] shrink-0" />
+          <div>
+            <div class="text-xl font-bold text-[var(--foreground)]">Syahrul Ramadhan S</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Jakarta, Indonesia &bull; +62 812-4494-7803 &bull; syahrul.my.id &bull; github.com/syahrulramadhans</div>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Ringkasan</div>
+          <p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]">Lulusan S1 Teknik Informatika (S.Kom) yang memadukan pengembangan produk web &amp; AI (TypeScript, Cloudflare Workers/D1, Netlify, Firebase, Python) dengan pengalaman operasional CRM Omnichannel, konversi lead, dan transisi AI Customer Service.</p>
+        </div>
+        <div class="space-y-2">
+          <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Pengalaman</div>
+          <div class="space-y-2.5 text-xs sm:text-sm">
+            <div><div class="font-semibold text-[var(--foreground)]">Customer Acquisition (CA) &mdash; KYZN <span class="font-normal text-[var(--muted-foreground)]">(Des 2024 &ndash; Sekarang)</span></div><p class="text-[var(--muted-foreground)] mt-0.5">Menghasilkan 1.706 MQL+ (peak 120%), menangani 300&ndash;500 inquiry/hari lintas 5 cabang via SleekFlow &amp; Dashbird CRM, KPI Looker Studio, dan mendukung proyek AI Customer Service Transition.</p></div>
+            <div><div class="font-semibold text-[var(--foreground)]">Independent Product Builder &mdash; Web &amp; AI <span class="font-normal text-[var(--muted-foreground)]">(2025 &ndash; Sekarang)</span></div><p class="text-[var(--muted-foreground)] mt-0.5">Membangun Clinic CRM AI, Aplikasi MXPoint (Match XPoint), dan DompetKita di Cloudflare Workers &amp; D1, Netlify, dan Firebase.</p></div>
+            <div><div class="font-semibold text-[var(--foreground)]">Data Management (Internship) &mdash; PT Telkom Indonesia, Tbk <span class="font-normal text-[var(--muted-foreground)]">(Jul &ndash; Agu 2021)</span></div><p class="text-[var(--muted-foreground)] mt-0.5">Validasi dan pemeliharaan akurasi data produk &amp; operasional divisi Regional VII.</p></div>
+            <div><div class="font-semibold text-[var(--foreground)]">Technician Fiber Optic (Internship) &mdash; PT Telkom Akses <span class="font-normal text-[var(--muted-foreground)]">(Jul &ndash; Okt 2017)</span></div><p class="text-[var(--muted-foreground)] mt-0.5">Splicing kabel fiber optik, instalasi jaringan pelanggan baru, dan pengujian koneksi lapangan.</p></div>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Pendidikan &amp; Sertifikasi</div>
+          <div class="text-xs sm:text-sm text-[var(--foreground)] space-y-1">
+            <div><strong>S1 Teknik Informatika (S.Kom)</strong> &mdash; Telkom University Bandung (2018 &ndash; 2024)</div>
+            <div><strong>Teknik Komputer &amp; Jaringan (TKJ)</strong> &mdash; SMK Telkom Makassar (2015 &ndash; 2018) &bull; Cisco Networking Essentials (2017)</div>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <div class="text-xs font-mono uppercase tracking-wider text-[var(--accent)]">Keahlian Utama</div>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">TypeScript, React, Next.js, Node.js, Cloudflare Workers &amp; D1, Netlify, Firebase, Python, Tailwind CSS, SleekFlow, Dashbird CRM, Looker Studio, AI/LLM Integration.</p>
+        </div>
+      </div>
+      <div class="px-6 py-4 border-t border-[var(--border)] bg-[var(--card)] flex flex-wrap items-center justify-end gap-2.5">
+        <button type="button" onclick="downloadCvFile()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer">Unduh CV (.html siap cetak PDF)</button>
+        <button type="button" onclick="printCv()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors cursor-pointer">Cetak / Simpan PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm" role="dialog" aria-modal="true" onclick="if(event.target.id==='lightbox')closeLightbox()">
+    <button type="button" onclick="closeLightbox()" aria-label="Tutup perbesar gambar" class="absolute top-4 right-4 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/10 text-white hover:bg-white/20 cursor-pointer">Tutup &times;</button>
+    <div class="max-w-5xl w-full flex flex-col items-center gap-3">
+      <img id="lightbox-img" src="" alt="" class="max-h-[82vh] w-auto max-w-full rounded-xl border border-white/15 shadow-2xl object-contain" />
+      <p id="lightbox-caption" class="text-xs font-mono text-white/80"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm px-4 py-3 rounded-xl border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] text-xs font-medium shadow-lg"></div>
+
+  <script>
+    const PAGES = ['about', 'work', 'experience', 'contact'];
+    const PAGE_TITLES = {
+      about: 'About — Syahrul Ramadhan',
+      work: 'Work — Syahrul Ramadhan',
+      experience: 'Experience — Syahrul Ramadhan',
+      contact: 'Kontak — Syahrul Ramadhan'
+    };
+
+    const workItems = [
+      {
+        id: 'clinic-crm-ai',
+        typeLabel: 'Web App • AI',
+        year: '2026',
+        role: 'Product Builder & Full-Stack',
+        status: 'Live Production',
+        platform: 'Cloudflare Pages & D1',
+        title: 'Clinic CRM AI',
+        summary: 'Sistem manajemen hubungan pasien (CRM) multi-cabang untuk klinik yang terintegrasi dengan AI guna mempercepat penjadwalan, tindak lanjut WhatsApp, dan analisa jam sibuk.',
+        tags: ['TypeScript', 'Cloudflare D1', 'AI Draft WA', 'Analytics', 'Multi-Branch CRM'],
+        repoUrl: 'https://github.com/syahrulramadhans/clinic-crm-ai',
+        liveUrl: 'https://crm.syahrul.my.id/',
+        activeSlide: 0,
+        slides: [
+          { label: 'Halaman Login (Live)', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/crm-1-login.webp', url: 'crm.syahrul.my.id' },
+          { label: 'Analytics & Busiest Hours', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/crm-2-analytics.webp', url: 'crm.syahrul.my.id/analytics' },
+          { label: 'Detail Pasien & AI Draft WA', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/crm-3-patient.webp', url: 'crm.syahrul.my.id/contacts/detail' }
+        ],
+        problem: 'Tim front-desk dan customer service klinik sering kewalahan melacak riwayat konsultasi pasien, catatan alergi medis, jadwal kontrol lintas cabang, dan membalas tindak lanjut WhatsApp satu per satu secara manual.',
+        features: [
+          { title: 'Multi-Branch & Pipeline D1', desc: 'Filter cepat seluruh cabang (Jakarta & Semarang) dengan status lead yang tersinkronisasi real-time di Cloudflare D1.' },
+          { title: 'Heatmap Busiest Hours', desc: 'Analisa jam & hari tersibuk klinik secara visual untuk membantu penjadwalan staf dan dokter lebih akurat.' },
+          { title: 'Profil Medis & Deposit Pasien', desc: 'Menyimpan catatan alergi/pantangan medis, jenis kulit, saldo deposit, riwayat transaksi, dan jadwal appointment dalam satu layar.' },
+          { title: 'Ask AI Studio & AI Draft WA', desc: 'Membantu staf menyusun pesan follow-up WhatsApp yang personal dan cepat sesuai konteks pasien.' }
+        ],
+        architecture: 'Dibangun menggunakan TypeScript agar struktur data pasien dan transaksi aman secara tipe (type-safe), di-deploy di Cloudflare Pages dengan database relasional Cloudflare D1 yang cepat (latensi rendah ~68 ms) serta integrasi LLM untuk fitur AI Draft WA.'
+      },
+      {
+        id: 'mxpoint',
+        typeLabel: 'Web App • League',
+        year: '2026',
+        role: 'Product Builder & Full-Stack',
+        status: 'Live Production',
+        platform: 'Cloudflare Workers',
+        title: 'Aplikasi MXPoint (Match XPoint)',
+        summary: 'Aplikasi web manajemen grup & klasemen pertandingan pingpong privat (MXP League) lengkap dengan Podium Top 3 Table King, perhitungan MMR otomatis, dan Asisten Suara Gemini.',
+        tags: ['MXP League', 'MMR / K-Factor', 'Gemini Voice AI', 'Leaderboard', 'Cloudflare Workers'],
+        repoUrl: null,
+        liveUrl: 'https://mxp.syahrul.my.id/',
+        activeSlide: 0,
+        slides: [
+          { label: 'Halaman Login (Live)', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/mxp-1-login.webp', url: 'mxp.syahrul.my.id' },
+          { label: 'Klasemen & Podium Table King', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/mxp-2-klasemen.webp', url: 'mxp.syahrul.my.id/klasemen' },
+          { label: 'Catat Match & Asisten Suara AI', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/mxp-3-catat.webp', url: 'mxp.syahrul.my.id/catat' }
+        ],
+        problem: 'Komunitas olahraga privat sering kesulitan mencatat ratusan skor pertandingan secara adil, menghitung peringkat pemain berdasarkan kualitas lawan, dan menjaga keseruan liga tanpa spreadsheet manual yang ribet di HP.',
+        features: [
+          { title: 'Podium Top 3 Table King', desc: 'Menampilkan peringkat teratas, win-rate (WR), julukan pemain, Total Duel (296+ match), King Slayer, dan Top Streak.' },
+          { title: 'Format Tunggal (1v1) & Ganda (2v2)', desc: 'Pencatatan skor fleksibel untuk pertandingan tunggal maupun ganda dengan sistem rating MMR (K-Factor 32).' },
+          { title: 'Asisten Suara Gemini AI', desc: 'Memungkinkan admin atau pemain mencatat hasil pertandingan cukup lewat perintah suara tanpa repot mengetik.' },
+          { title: 'Grup Privat & Mode Backdate', desc: 'Autentikasi akun per grup privat serta fitur admin untuk mencatat tanggal & jam tanding mundur (backdate).' }
+        ],
+        architecture: 'Dijalankan di Cloudflare Workers dengan antarmuka mobile-first yang ringan, autentikasi privat, kalkulasi rating MMR otomatis di sisi server, serta integrasi Gemini AI untuk pencatatan berbasis suara.'
+      },
+      {
+        id: 'dompetkita',
+        typeLabel: 'Aplikasi Keuangan',
+        year: '2026',
+        role: 'Product Builder & Full-Stack',
+        status: 'Live Production',
+        platform: 'Cloudflare Workers & D1',
+        title: 'DompetKita',
+        summary: 'Aplikasi pencatatan keuangan rumah tangga berbasis Cloudflare D1 untuk memantau pengeluaran harian (Suami, Istri, Bersama), alokasi kategori, tren belanja, hingga daftar belanja interaktif.',
+        tags: ['Cloudflare D1', 'Finance Tracker', 'Household Budget', 'Analytics', 'Web App'],
+        repoUrl: null,
+        liveUrl: 'https://dompetkita.syahrulramadhans081299.workers.dev/',
+        activeSlide: 0,
+        slides: [
+          { label: 'Ringkasan & Tren Pengeluaran', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/dompetkita-1-ringkasan.webp', url: 'dompetkita.syahrulramadhans081299.workers.dev' },
+          { label: 'Riwayat Transaksi Harian', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/dompetkita-2-transaksi.webp', url: 'dompetkita.syahrulramadhans081299.workers.dev' },
+          { label: 'Daftar Belanja (Checklist)', src: 'https://raw.githubusercontent.com/syahrulramadhans/syahrul-portfolio/main/assets/dompetkita-3-belanja.webp', url: 'dompetkita.syahrulramadhans081299.workers.dev' }
+        ],
+        problem: 'Pencatatan pengeluaran rumah tangga bersama sering terpisah-pisah antar pasangan, sulit melihat siapa mengeluarkan berapa untuk kategori apa, dan daftar belanja sering lupa dimasukkan ke catatan pengeluaran aktual.',
+        features: [
+          { title: 'Pemisahan Suami, Istri & Bersama', desc: 'Langsung melihat proporsi kontribusi pengeluaran per bulan secara transparan dalam satu dashboard ringkas.' },
+          { title: 'Alokasi Kategori & Tren Harian', desc: 'Visualisasi donut chart per kategori (Makan, Transportasi, Rumah, Kesehatan) serta grafik ritme belanja harian & hari paling boros.' },
+          { title: 'Riwayat Transaksi + Pencarian Cepat', desc: 'Filter berdasarkan pemilik (Semua/Suami/Istri/Bersama), kategori, pencarian teks, hingga lampiran foto bukti belanja.' },
+          { title: 'Daftar Belanja Otomatis Tercatat', desc: 'Checklist barang yang perlu dibeli; saat dicentang selesai, otomatis masuk ke catatan pengeluaran aktual di Cloudflare D1.' }
+        ],
+        architecture: 'Dibangun di atas Cloudflare Workers & Cloudflare D1 untuk sinkronisasi instan antar perangkat pasangan dengan desain antarmuka monokrom yang bersih, ringan, dan nyaman digunakan setiap hari.'
+      }
+    ];
+
+    let activeProjectId = null;
+
+    function renderSlideContent(slide, isLarge = false) {
+      const clickAttr = isLarge ? `onclick="openLightbox('${slide.src}', '${slide.label.replace(/'/g, "\\'")}')"` : '';
+      const imgCursor = isLarge ? 'cursor-zoom-in' : '';
+      return `<div class="w-full bg-[var(--content)]">
+        <div class="flex items-center justify-between gap-2 px-3.5 py-2 border-b border-[var(--border)] bg-[var(--background)]">
+          <div class="flex items-center gap-1.5 shrink-0">
+            <span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+          </div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)] truncate">${slide.url || 'preview.app'}</span>
+          <span class="text-xs text-[var(--muted-foreground)] truncate max-w-[180px] hidden sm:inline">${isLarge ? 'Klik gambar untuk perbesar' : slide.label}</span>
+        </div>
+        <div class="relative w-full ${isLarge ? 'bg-[var(--background)] flex items-center justify-center max-h-[540px]' : 'h-52 bg-[var(--background)]'} overflow-hidden">
+          <img src="${slide.src}" alt="${slide.label}" loading="lazy" ${clickAttr} class="${isLarge ? 'w-full max-h-[540px] object-contain ' + imgCursor : 'w-full h-full object-cover object-top'}" />
+        </div>
+      </div>`;
+    }
+
+    function setActiveNav(sectionId) {
+      const target = PAGES.includes(sectionId) ? sectionId : 'about';
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const isActive = btn.dataset.nav === target;
+        btn.className = isActive
+          ? 'nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer bg-[var(--accent-soft)] text-[var(--accent)] font-semibold'
+          : 'nav-btn px-3.5 py-1.5 rounded-lg transition-all cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+        btn.setAttribute('aria-current', isActive ? 'page' : 'false');
+      });
+      document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+        const isActive = btn.dataset.mobileNav === target;
+        btn.className = isActive
+          ? 'mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer bg-[var(--accent-soft)] text-[var(--accent)] font-semibold'
+          : 'mobile-nav-btn w-full text-left px-3.5 py-2 rounded-xl text-sm cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+      });
+      if (!activeProjectId) document.title = PAGE_TITLES[target] || 'Syahrul Ramadhan';
+    }
+
+    function showHomeView() {
+      activeProjectId = null;
+      document.getElementById('project-view').classList.add('hidden');
+      document.getElementById('home-view').classList.remove('hidden');
+    }
+
+    function navigateTo(page, updateUrl = true) {
+      const target = PAGES.includes(page) ? page : 'about';
+      const wasProjectPage = Boolean(activeProjectId);
+      if (wasProjectPage) showHomeView();
+      setActiveNav(target);
+      const nextUrl = target === 'about' ? '/' : '/#' + target;
+      if (updateUrl && (window.location.pathname !== '/' || window.location.hash !== (target === 'about' ? '' : '#' + target))) {
+        history.pushState({ view: 'home', section: target }, '', nextUrl);
+      }
+      const el = document.getElementById(target);
+      if (el) {
+        const behavior = wasProjectPage ? 'auto' : 'smooth';
+        if (target === 'about') window.scrollTo({ top: 0, behavior });
+        else el.scrollIntoView({ behavior, block: 'start' });
+      }
+    }
+
+    function backToWork() { navigateTo('work', true); }
+
+    function openProjectPage(id, updateUrl = true) {
+      const item = workItems.find(w => w.id === id);
+      if (!item) { navigateTo('work', updateUrl); return; }
+      activeProjectId = id;
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('project-view').classList.remove('hidden');
+      setActiveNav('work');
+      document.title = item.title + ' — Syahrul Ramadhan';
+      if (updateUrl && window.location.pathname !== '/work/' + id) {
+        history.pushState({ view: 'project', id }, '', '/work/' + id);
+      }
+      document.getElementById('proj-category').textContent = item.typeLabel + ' • ' + item.year;
+      document.getElementById('proj-title').textContent = item.title;
+      document.getElementById('proj-summary').textContent = item.summary;
+      const liveBtn = item.liveUrl ? `<a href="${item.liveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity">Buka Aplikasi Live &nearr;</a>` : '';
+      const repoBtn = item.repoUrl ? `<a href="${item.repoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] transition-colors">Lihat GitHub &nearr;</a>` : '';
+      document.getElementById('proj-actions').innerHTML = liveBtn + repoBtn;
+      renderProjectPageGallery(item);
+      document.getElementById('proj-meta-grid').innerHTML = [
+        { k: 'Peran', v: item.role },
+        { k: 'Tahun', v: item.year },
+        { k: 'Status', v: item.status },
+        { k: 'Platform', v: item.platform }
+      ].map(m => `<div class="p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)]"><div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">${m.k}</div><div class="text-sm font-semibold text-[var(--foreground)] mt-1">${m.v}</div></div>`).join('');
+      document.getElementById('proj-problem').textContent = item.problem;
+      document.getElementById('proj-features').innerHTML = item.features.map(f => `<div class="p-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-1.5"><div class="w-5 h-1 rounded-full bg-[var(--accent)] mb-2"></div><h3 class="text-sm sm:text-base font-bold text-[var(--foreground)]">${f.title}</h3><p class="text-xs sm:text-sm leading-relaxed text-[var(--muted-foreground)]">${f.desc}</p></div>`).join('');
+      document.getElementById('proj-architecture').textContent = item.architecture;
+      document.getElementById('proj-tags').innerHTML = item.tags.map(t => `<span class="px-3 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">${t}</span>`).join('');
+      const curIdx = workItems.findIndex(w => w.id === id);
+      const nextItem = workItems[(curIdx + 1) % workItems.length];
+      document.getElementById('proj-next').innerHTML = `<button type="button" onclick="openProjectPage('${nextItem.id}')" class="w-full text-left p-5 sm:p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] hover:border-[var(--accent)] transition-colors flex items-center justify-between gap-4 cursor-pointer group"><div class="space-y-1"><div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">Proyek Selanjutnya</div><div class="text-lg sm:text-xl font-bold text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors">${nextItem.title}</div><div class="text-xs text-[var(--muted-foreground)]">${nextItem.typeLabel} &bull; ${nextItem.year}</div></div><span class="px-4 py-2 rounded-xl text-xs font-semibold bg-[var(--accent-soft)] text-[var(--accent)] shrink-0">Lihat &rarr;</span></button>`;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function renderProjectPageGallery(item) {
+      const idx = Math.min(item.activeSlide || 0, item.slides.length - 1);
+      item.activeSlide = idx;
+      const currentSlide = item.slides[idx];
+      document.getElementById('proj-gallery-stage').innerHTML = `${renderSlideContent(currentSlide, true)}
+        <div class="flex items-center justify-between gap-3 px-4 py-3 border-t border-[var(--border)] bg-[var(--background)]">
+          <div class="flex items-center gap-2.5 min-w-0"><span class="text-xs font-mono tabular-nums text-[var(--accent)] font-semibold">${idx + 1} / ${item.slides.length}</span><span class="text-xs sm:text-sm font-medium text-[var(--foreground)] truncate">${currentSlide.label}</span></div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            ${currentSlide.custom ? '<button type="button" onclick="removeProjectSlide()" class="px-3 py-1.5 rounded-lg text-xs text-[var(--error)] border border-[var(--border)] hover:bg-[var(--secondary)] cursor-pointer">Hapus</button>' : ''}
+            <button type="button" onclick="stepProjectSlide(-1)" class="px-3 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] cursor-pointer">&larr; Prev</button>
+            <button type="button" onclick="stepProjectSlide(1)" class="px-3 py-1.5 rounded-lg text-xs border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] cursor-pointer">Next &rarr;</button>
+          </div>
+        </div>`;
+      document.getElementById('proj-gallery-thumbs').innerHTML = item.slides.map((s, i) => `<button type="button" onclick="selectProjectSlide(${i})" class="px-3.5 py-1.5 rounded-lg text-xs whitespace-nowrap transition-colors cursor-pointer ${i === idx ? 'bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold' : 'border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]'}">${i + 1}. ${s.label}</button>`).join('');
+    }
+
+    function stepProjectSlide(delta) { const item = workItems.find(w => w.id === activeProjectId); if (!item) return; item.activeSlide = (item.activeSlide + delta + item.slides.length) % item.slides.length; renderProjectPageGallery(item); renderWork(); }
+    function selectProjectSlide(index) { const item = workItems.find(w => w.id === activeProjectId); if (!item) return; item.activeSlide = index; renderProjectPageGallery(item); renderWork(); }
+    function removeProjectSlide() { const item = workItems.find(w => w.id === activeProjectId); if (!item || item.slides.length <= 1) return; item.slides.splice(item.activeSlide, 1); item.activeSlide = Math.max(0, item.activeSlide - 1); renderProjectPageGallery(item); renderWork(); showToast('Slide screenshot dihapus.'); }
+
+    function handleProjectPageUpload(event) {
+      const files = Array.from(event.target.files || []);
+      const item = workItems.find(w => w.id === activeProjectId);
+      if (!files.length || !item) return;
+      let loaded = 0;
+      files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const cleanName = file.name.replace(/\.[^.]+$/, '').slice(0, 28) || ('Tampilan ' + (item.slides.length + 1));
+          item.slides.push({ label: cleanName, src: e.target.result, url: item.liveUrl ? item.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '') : item.title.toLowerCase(), custom: true });
+          if (++loaded === files.length) { item.activeSlide = item.slides.length - 1; renderProjectPageGallery(item); renderWork(); showToast(files.length + ' screenshot ditambahkan ke ' + item.title + '.'); }
+        };
+        reader.readAsDataURL(file);
+      });
+      event.target.value = '';
+    }
+
+    function openLightbox(src, caption) { document.getElementById('lightbox-img').src = src; document.getElementById('lightbox-caption').textContent = caption || ''; const lb = document.getElementById('lightbox'); lb.classList.remove('hidden'); lb.classList.add('flex'); }
+    function closeLightbox() { const lb = document.getElementById('lightbox'); lb.classList.add('hidden'); lb.classList.remove('flex'); }
+
+    function updateActiveSectionOnScroll() {
+      if (activeProjectId) return;
+      const scrollPos = window.scrollY + 140;
+      const docBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      if (docBottom) { setActiveNav('contact'); return; }
+      let current = 'about';
+      for (const id of PAGES) { const el = document.getElementById(id); if (el && el.offsetTop <= scrollPos) current = id; }
+      setActiveNav(current);
+    }
+
+    function stepCardSlide(event, projectId, delta) {
+      event.stopPropagation();
+      const item = workItems.find(w => w.id === projectId);
+      if (!item || !item.slides.length) return;
+      item.activeSlide = (item.activeSlide + delta + item.slides.length) % item.slides.length;
+      renderWork();
+    }
+
+    function renderWork() {
+      const grid = document.getElementById('work-grid');
+      document.getElementById('work-count').textContent = String(workItems.length);
+      grid.innerHTML = workItems.map(item => {
+        const idx = Math.min(item.activeSlide || 0, item.slides.length - 1);
+        const currentSlide = item.slides[idx];
+        return `<article onclick="openProjectPage('${item.id}')" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPage('${item.id}')}" class="group rounded-2xl border border-[var(--border)] bg-[var(--card)] hover:border-[var(--accent)] hover:-translate-y-0.5 transition-all cursor-pointer overflow-hidden flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="relative border-b border-[var(--border)] overflow-hidden">
+              ${renderSlideContent(currentSlide, false)}
+              <div class="flex items-center justify-between gap-2 px-3.5 py-2 border-t border-[var(--border)] bg-[var(--background)]/95">
+                <span class="text-xs text-[var(--muted-foreground)] truncate">${currentSlide.label}</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" onclick="stepCardSlide(event,'${item.id}',-1)" aria-label="Tampilan sebelumnya" class="w-6 h-6 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] flex items-center justify-center text-xs cursor-pointer">&lsaquo;</button>
+                  <span class="text-xs font-mono tabular-nums text-[var(--muted-foreground)] px-1">${idx + 1}/${item.slides.length}</span>
+                  <button type="button" onclick="stepCardSlide(event,'${item.id}',1)" aria-label="Tampilan berikutnya" class="w-6 h-6 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--accent)] flex items-center justify-center text-xs cursor-pointer">&rsaquo;</button>
+                </div>
+              </div>
+            </div>
+            <div class="p-5 sm:p-6 space-y-2.5">
+              <div class="flex items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]"><span class="font-mono uppercase tracking-wider text-[var(--accent)]">${item.typeLabel}</span><span class="tabular-nums">${item.year}</span></div>
+              <h2 class="text-lg font-bold text-[var(--foreground)] group-hover:text-[var(--accent)] transition-colors">${item.title}</h2>
+              <p class="text-sm leading-relaxed text-[var(--muted-foreground)] line-clamp-3">${item.summary}</p>
+            </div>
+          </div>
+          <div class="px-5 sm:px-6 py-4 border-t border-[var(--card-border)] flex items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">${item.tags.slice(0, 3).map(t => `<span class="px-2.5 py-0.5 rounded-md text-xs border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">${t}</span>`).join('')}</div>
+            <span class="text-xs font-semibold text-[var(--accent)] shrink-0">Detail Produk &rarr;</span>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    function closeWorkModal() {}
+    function openCvModal() { const m = document.getElementById('cv-modal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+    function closeCvModal() { const m = document.getElementById('cv-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function toggleTheme() { const d = document.documentElement.classList.toggle('dark'); localStorage.setItem('theme', d ? 'dark' : 'light'); }
+
+    function getPrintableCvHtml() {
+      return '<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"/><title>CV - Syahrul Ramadhan S</title><style>body{font-family:system-ui,-apple-system,sans-serif;color:#111827;max-width:780px;margin:40px auto;padding:0 24px;line-height:1.6}h1{margin:0;font-size:26px}.meta{color:#4b5563;font-size:13px;margin-top:4px;padding-bottom:16px;border-bottom:1px solid #e5e7eb}h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#374151;margin-top:24px;border-bottom:1px solid #e5e7eb;padding-bottom:6px}.item{margin-top:12px}.item-title{font-weight:600;font-size:15px}.item-sub{color:#6b7280;font-size:13px}ul{margin:6px 0 0 18px;padding:0;font-size:14px}p{font-size:14px;margin:8px 0}</style></head><body><h1>Syahrul Ramadhan S</h1><div class="meta">Jakarta, Indonesia &bull; +62 812-4494-7803 &bull; syahrulramadhans081299@gmail.com &bull; syahrul.my.id</div><h2>Ringkasan Profil</h2><p>Lulusan S1 Teknik Informatika (S.Kom) yang memadukan pengembangan produk web &amp; AI (TypeScript, Cloudflare Workers/D1, Netlify, Firebase, Python) dengan pengalaman operasional CRM Omnichannel, konversi lead, dan transisi AI Customer Service.</p><h2>Pengalaman</h2><div class="item"><div class="item-title">Customer Acquisition (CA) — KYZN (5 Cabang)</div><div class="item-sub">Des 2024 – Sekarang</div><ul><li>Menghasilkan 1.706 MQL+ dalam 12 bulan (peak 120%) lintas 5 cabang, menangani 300–500 inquiry harian via SleekFlow &amp; Dashbird CRM.</li><li>Menginisiasi branch-specific labeling, customer journey tracking, template chat terstandar, dan KPI tracking via Looker Studio.</li><li>Mendukung proyek AI Customer Service Transition (2026) dengan menyusun chat flows &amp; Knowledge Base bersama vendor AI eksternal.</li></ul></div><div class="item"><div class="item-title">Independent Product Builder — Web &amp; AI</div><div class="item-sub">2025 – Sekarang</div><ul><li>Membangun Clinic CRM AI (crm.syahrul.my.id), Match XPoint / MXP League (mxp.syahrul.my.id), dan DompetKita (dompetkita.syahrulramadhans081299.workers.dev) di Cloudflare Workers &amp; D1, Netlify, dan Firebase.</li></ul></div><div class="item"><div class="item-title">Data Management (Internship) — PT Telkom Indonesia, Tbk (Regional Div. VII)</div><div class="item-sub">Jul 2021 – Agu 2021</div><ul><li>Validasi, data entry, dan pemeliharaan akurasi data produk serta operasional divisi Regional VII.</li></ul></div><div class="item"><div class="item-title">Technician Fiber Optic (Internship) — PT Telkom Akses</div><div class="item-sub">Jul 2017 – Okt 2017</div><ul><li>Splicing kabel fiber optik (fusion splicer), instalasi jaringan baru, dan pengujian koneksi di lapangan.</li></ul></div><h2>Pendidikan &amp; Sertifikasi</h2><ul><li><strong>S1 Teknik Informatika (S.Kom)</strong> — Telkom University Bandung (2018 – 2024)</li><li><strong>Teknik Komputer &amp; Jaringan (TKJ)</strong> — SMK Telkom Makassar (2015 – 2018)</li><li><strong>Sertifikasi:</strong> Cisco Networking Essentials (2017)</li></ul><h2>Keahlian</h2><p>TypeScript, React, Next.js, Node.js, Cloudflare Workers &amp; D1, Netlify, Firebase, Python, Tailwind CSS, SleekFlow, Dashbird CRM, Looker Studio, Omnichannel CS, AI/LLM Integration.</p></body></html>';
+    }
+
+    function downloadCvFile() {
+      const blob = new Blob([getPrintableCvHtml()], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'CV-Syahrul-Ramadhan.html';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+      showToast('File CV-Syahrul-Ramadhan.html berhasil diunduh.');
+    }
+    function printCv() { const w = window.open('', '_blank', 'width=850,height=900'); if (w) { w.document.open(); w.document.write(getPrintableCvHtml()); w.document.close(); w.focus(); setTimeout(() => w.print(), 250); } else downloadCvFile(); }
+    function toggleMobileMenu() { const m = document.getElementById('mobile-menu'); const b = document.getElementById('mobile-menu-btn'); const isHidden = m.classList.contains('hidden'); m.classList.toggle('hidden'); document.getElementById('menu-icon-open').classList.toggle('hidden'); document.getElementById('menu-icon-close').classList.toggle('hidden'); b.setAttribute('aria-expanded', String(isHidden)); }
+    function closeMobileMenu() { if (!document.getElementById('mobile-menu').classList.contains('hidden')) toggleMobileMenu(); }
+    function copyEmail() { const email = document.getElementById('contact-email-text').textContent.trim(); if (navigator.clipboard) navigator.clipboard.writeText(email).then(() => showToast('Alamat email disalin ke clipboard.')); else showToast('Email: ' + email); }
+    function handleContactSubmit(event) { event.preventDefault(); const name = event.target.name.value.trim(); event.target.reset(); showToast('Terima kasih ' + name + '! Pesan Anda sudah tercatat.'); }
+    let toastTimer;
+    function showToast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.remove('hidden'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.add('hidden'), 3200); }
+
+    document.getElementById('cv-modal').addEventListener('click', e => { if (e.target.id === 'cv-modal') closeCvModal(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeLightbox(); closeCvModal(); }
+      else if (activeProjectId && e.key === 'ArrowRight') stepProjectSlide(1);
+      else if (activeProjectId && e.key === 'ArrowLeft') stepProjectSlide(-1);
+    });
+    window.addEventListener('scroll', updateActiveSectionOnScroll, { passive: true });
+
+    function routeFromLocation() {
+      const path = window.location.pathname.replace(/\/+$/, '');
+      if (path.startsWith('/work/')) {
+        const slug = path.slice('/work/'.length);
+        if (workItems.some(w => w.id === slug)) {
+          openProjectPage(slug, false);
+          return;
+        }
+      }
+      showHomeView();
+      const h = window.location.hash.replace('#', '');
+      if (PAGES.includes(h) && h !== 'about') {
+        setActiveNav(h);
+        setTimeout(() => { const el = document.getElementById(h); if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 60);
+      } else {
+        setActiveNav('about');
+      }
+    }
+
+    window.addEventListener('popstate', routeFromLocation);
+    window.addEventListener('hashchange', routeFromLocation);
+
+    renderWork();
+    routeFromLocation();
+  </script>
+</body>
+</html>
